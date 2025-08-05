@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Toko Digital SSN - Aulia</title>
+    <link>http://localhost:1313/</link>
+    <description>Recent content on Toko Digital SSN - Aulia</description>
+    <image>
+      <title>Toko Digital SSN - Aulia</title>
+      <url>http://localhost:1313/logo.png</url>
+      <link>http://localhost:1313/logo.png</link>
+    </image>
+    <generator>Hugo -- 0.148.2</generator>
+    <language>id-ID</language>
+    <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Seleraku</title>
+      <link>http://localhost:1313/produk/bumbu-adik/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/produk/bumbu-adik/</guid>
+      <description>&lt;p&gt;&lt;strong&gt;Pusat Bumbu Masak&lt;/strong&gt;&lt;br&gt;
+Cocok untuk ibu-ibu yang suka masak.&lt;/p&gt;
+&lt;p&gt;Harga: Rp65.000&lt;br&gt;
+Pengiriman: Seluruh Indonesia&lt;/p&gt;
+&lt;p&gt;Kalau Anda beli, saya antar.&lt;br&gt;
+Kalau Anda mau jual juga, saya bimbing dari nol.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Tentang SSN Channel</title>
+      <link>http://localhost:1313/tentang/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/tentang/</guid>
+      <description>&lt;p&gt;Assalamu alaikum, saya Aulia, owner SSN Channel.&lt;br&gt;
+Saya sedang membangun 1 juta toko digital rakyat,&lt;br&gt;
+untuk menyembuhkan yang sakit,&lt;br&gt;
+dan memberi penghasilan bagi yang butuh.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&amp;ldquo;Menyembuhkan yang sakit, memberi penghasilan bagi yang butuh&amp;rdquo;&lt;br&gt;
+— Visi SSN Channel&lt;/p&gt;&lt;/blockquote&gt;</description>
+    </item>
+  </channel>
+</rss>
